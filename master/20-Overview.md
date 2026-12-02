@@ -1,0 +1,115 @@
+---
+document_id: "university_geology_en:_index"
+series_id: "university_geology_en:_index"
+series_part: 2
+document_version: "1.0.1"
+created: "2026-11-27"
+updated: "2026-12-02"
+title: "Course overview – University · Geology"
+author: "Stephan Kühn"
+document_type: "Course overview"
+project_name: "Learning Courses"
+course: "geology"
+language: "en"
+group: "Course entry"
+study_level: "Bachelor foundations"
+study_role: "Core"
+categories: ["Education/Learning Courses", "University/Geology"]
+keywords: ["University · Geology"]
+website: "https://monowlith.com"
+github: "https://github.com/monowlith-com/learning-courses-university-geology-en"
+license: "CC BY-NC-SA 4.0 International"
+---
+
+# Course overview – University · Geology {#kurseinstieg}
+
+This compact self-study course covers geological materials, processes, time, structures and data. It draws on Earth science bachelor curricula. It does not replace laboratory or field training and grants no ECTS credits. Prerequisites: school mathematics, basic physics and chemistry; ideally introductory statistics. All calculations and mapping cases are synthetic learning models.
+
+The course comprises 8 modules and 24 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
+
+**Introduction:** [Geology](10-Introduction.md).
+
+## M1 – Foundations and Earth system {#S1}
+
+Focus: Geological evidence and rock cycle, Earth structure and geophysics, Plate tectonics and ocean basins.
+
+- [M1-L1 – Geological evidence and rock cycle](30-M01-L01.md)
+
+- [M1-L2 – Earth structure and geophysics](30-M01-L02.md)
+
+- [M1-L3 – Plate tectonics and ocean basins](30-M01-L03.md)
+
+## M2 – Mineralogy and analytical methods {#S2}
+
+Focus: Crystal chemistry and silicates, Mineral identification and microscopy, Phase equilibria and geochemistry.
+
+- [M2-L1 – Crystal chemistry and silicates](30-M02-L01.md)
+
+- [M2-L2 – Mineral identification and microscopy](30-M02-L02.md)
+
+- [M2-L3 – Phase equilibria and geochemistry](30-M02-L03.md)
+
+## M3 – Petrology {#S3}
+
+Focus: Magma generation and crystallization, Igneous rocks and volcanism, Metamorphism and P-T paths.
+
+- [M3-L1 – Magma generation and crystallization](30-M03-L01.md)
+
+- [M3-L2 – Igneous rocks and volcanism](30-M03-L02.md)
+
+- [M3-L3 – Metamorphism and P-T paths](30-M03-L03.md)
+
+## M4 – Sedimentology and surface processes {#S4}
+
+Focus: Weathering, erosion and transport, Sediments, diagenesis and facies, Sedimentary basins and sequences.
+
+- [M4-L1 – Weathering, erosion and transport](30-M04-L01.md)
+
+- [M4-L2 – Sediments, diagenesis and facies](30-M04-L02.md)
+
+- [M4-L3 – Sedimentary basins and sequences](30-M04-L03.md)
+
+## M5 – Stratigraphy and Earth history {#S5}
+
+Focus: Relative time and correlation, Isotope geology and geochronology, Earth history, fossils and palaeoenvironments.
+
+- [M5-L1 – Relative time and correlation](30-M05-L01.md)
+
+- [M5-L2 – Isotope geology and geochronology](30-M05-L02.md)
+
+- [M5-L3 – Earth history, fossils and palaeoenvironments](30-M05-L03.md)
+
+## M6 – Structural geology and tectonics {#S6}
+
+Focus: Stress, strain and rheology, Folds, faults and orogenesis, Earthquakes and tectonic reconstruction.
+
+- [M6-L1 – Stress, strain and rheology](30-M06-L01.md)
+
+- [M6-L2 – Folds, faults and orogenesis](30-M06-L02.md)
+
+- [M6-L3 – Earthquakes and tectonic reconstruction](30-M06-L03.md)
+
+## M7 – Applied geology {#S7}
+
+Focus: Hydrogeology and solute transport, Resources and mineral deposits, Geohazards and environmental geology.
+
+- [M7-L1 – Hydrogeology and solute transport](30-M07-L01.md)
+
+- [M7-L2 – Resources and mineral deposits](30-M07-L02.md)
+
+- [M7-L3 – Geohazards and environmental geology](30-M07-L03.md)
+
+## M8 – Mapping, data and research project {#S8}
+
+Focus: Geological maps and cross sections, GIS, data quality and uncertainty, Integrative geological research project.
+
+- [M8-L1 – Geological maps and cross sections](30-M08-L01.md)
+
+- [M8-L2 – GIS, data quality and uncertainty](30-M08-L02.md)
+
+- [M8-L3 – Integrative geological research project](30-M08-L03.md)
+
+## Companion material {#S9}
+
+- [Study path](50-Study-Path.md)
+- [Sources](60-Sources.md)
