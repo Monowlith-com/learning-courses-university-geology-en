@@ -2,9 +2,9 @@
 document_id: "university_geology_en:_index"
 series_id: "university_geology_en:_index"
 series_part: 2
-document_version: "1.0.1"
+document_version: "1.0.2"
 created: "2026-11-27"
-updated: "2026-12-02"
+updated: "2026-12-03"
 title: "Course overview – University · Geology"
 author: "Stephan Kühn"
 document_type: "Course overview"
@@ -23,9 +23,9 @@ license: "CC BY-NC-SA 4.0 International"
 
 # Course overview – University · Geology {#kurseinstieg}
 
-This compact self-study course covers geological materials, processes, time, structures and data. It draws on Earth science bachelor curricula. It does not replace laboratory or field training and grants no ECTS credits. Prerequisites: school mathematics, basic physics and chemistry; ideally introductory statistics. All calculations and mapping cases are synthetic learning models.
+This compact self-study course covers geological materials, processes, time, structures and data. It draws on Earth science bachelor curricula and includes selected quantitative extensions at master level. It does not replace laboratory or field training and grants no ECTS credits. Prerequisites: school mathematics, basic physics and chemistry; ideally introductory statistics. All calculations and mapping cases are synthetic learning models.
 
-The course comprises 8 modules and 24 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
+The course comprises 9 modules and 27 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study as well as learners seeking advanced topics. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
 
 **Introduction:** [Geology](10-Introduction.md).
 
@@ -108,6 +108,16 @@ Focus: Geological maps and cross sections, GIS, data quality and uncertainty, In
 - [M8-L2 – GIS, data quality and uncertainty](30-M08-L02.md)
 
 - [M8-L3 – Integrative geological research project](30-M08-L03.md)
+
+## M9 – Quantitative field and subsurface methods {#S10}
+
+Advanced study after M1–M8: Apparent dip and cross-section geometry, Pumping tests and aquifer parameters, Effective stress and slope stability.
+
+- [M9-L1 – Apparent dip and cross-section geometry](30-M09-L01.md)
+
+- [M9-L2 – Pumping tests and aquifer parameters](30-M09-L02.md)
+
+- [M9-L3 – Effective stress and slope stability](30-M09-L03.md)
 
 ## Companion material {#S9}
 

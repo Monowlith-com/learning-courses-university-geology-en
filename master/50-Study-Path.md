@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_en:study-path"
 series_id: "university_geology_en:_index"
-series_part: 27
-document_version: "1.0.1"
+series_part: 30
+document_version: "1.0.2"
 created: "2026-11-27"
-updated: "2026-12-02"
+updated: "2026-12-03"
 title: "Study path"
 author: "Stephan Kühn"
 document_type: "Study path"
@@ -33,5 +33,9 @@ Complete M1–M2 as foundations, then M3–M4 and M5–M6. M7 assumes these conc
 - [Structural geology and tectonics](30-M06-L01.md)
 - [Applied geology](30-M07-L01.md)
 - [Mapping, data and research project](30-M08-L01.md)
+
+- [Quantitative field and subsurface methods](30-M09-L01.md)
+
+After M8, quantitative extensions follow that are optional for the bachelor foundation pathway. M9-L2 is core material in the advanced pathway offered here; M9-L3 is elective material. M9-L1 serves as a bridge: revise trigonometry and angle conventions. M9-L2 is a foundational model at an advanced level; review logarithms, units and Darcy flow. M9-L3 extends engineering geology; review force decomposition and effective stress. Finally, prepare a table for each calculation with inputs, assumptions, result, sensitivity and additional observations needed. Supervised field and laboratory work and numerical modelling remain necessary for university study.
 
 [Sources](60-Sources.md)

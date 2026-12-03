@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_en:sources"
 series_id: "university_geology_en:_index"
-series_part: 28
-document_version: "1.0.1"
+series_part: 31
+document_version: "1.0.2"
 created: "2026-11-27"
-updated: "2026-12-02"
+updated: "2026-12-03"
 title: "Sources"
 author: "Stephan Kühn"
 document_type: "Sources"
@@ -28,6 +28,12 @@ license: "CC BY-NC-SA 4.0 International"
 - [Universität Potsdam – Geowissenschaften B.Sc.](https://www.uni-potsdam.de/de/studium/studienangebot/bachelor/ein-fach-bachelor/geowissenschaften) · Curriculum evidence · Last accessed: 2026-11-27
 - [Universität Freiburg – Modulhandbuch WS 2025/26](https://uni-freiburg.de/unr-bachelor/wp-content/uploads/sites/400/Moduhandbuch_WiSe_2025_2026.pdf) · Curriculum evidence · Last accessed: 2026-11-27
 - [UCL – Geology BSc/MSci](https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/study-earth-sciences/undergraduate-degrees/geology) · Curriculum evidence · Last accessed: 2026-11-27
+
+- [University of Oxford – Earth Sciences: Course Information](https://www.earth.ox.ac.uk/undergraduate/course-information) · Curriculum evidence · Last accessed: 2026-12-03
+- [University of Colorado Boulder – Geology BA](https://catalog.colorado.edu/undergraduate/colleges-schools/arts-sciences/programs-study/geological-sciences/geology-bachelor-arts-ba/) · Curriculum evidence · Last accessed: 2026-12-03
+- [University of Otago – Geology qualifications](https://www.otago.ac.nz/geology/study/qualifications) · Curriculum evidence · Last accessed: 2026-12-03
+- [Ruhr-Universität Bochum – Geosciences MSc: Module handbook and study plan](https://www.geo.ruhr-uni-bochum.de/index.php/en/informationen-fuer-studierende/master-modulhandbuch-und-modulplan) · Curriculum evidence · Last accessed: 2026-12-03
+- [ETH Zürich – Major in Engineering Geology](https://eaps.ethz.ch/en/studies/master/earth-sciences/engineering-geology.html) · Curriculum evidence · Last accessed: 2026-12-03
 
 ## Subject sources {#S2}
 
@@ -58,3 +64,8 @@ license: "CC BY-NC-SA 4.0 International"
 - [USGS NCGMP – GeMS: A standard format for the digital publication of geologic maps (2020)](https://www.usgs.gov/publications/gems-geologic-map-schema-a-standard-format-digital-publication-geologic-maps) · Subject relevance: [M8-L2](30-M08-L02.md) · Last accessed: 2026-11-27
 - [Steven Earle – Physical Geology – 2nd Edition, 1.1 What is Geology?](https://opentextbc.ca/physicalgeology2ed/chapter/1-1-what-is-geology/) · Scope, significance, methods and related disciplines; [Introduction](10-Introduction.md) · Last accessed: 2026-12-02
 - [Steven Earle – Physical Geology – 2nd Edition, 1.3 What Do Geologists Do?](https://opentextbc.ca/physicalgeology2ed/chapter/1-3-what-do-geologists-do/) · Professional fields and applications; [Introduction](10-Introduction.md) · Last accessed: 2026-12-02
+- [Allmendinger, R. W.; Cardozo, N.; Fisher, D. M. (2011) – Structural Geology Algorithms: Problem solving in structural geology](https://assets.cambridge.org/97811070/12004/excerpt/9781107012004_excerpt.pdf) · Subject relevance: [M9-L1](30-M09-L01.md) · Last accessed: 2026-12-03
+- [Woessner, W. W.; Stringer, A. C.; Poeter, E. P. (2023) – An Introduction to Hydraulic Testing in Hydrogeology: Basic Pumping, Slug, and Packer Methods](https://gw-project.org/books/an-introduction-to-hydraulic-testing-in-hydrogeology-basic-pumping-slug-and-packer-methods/) · Subject relevance: [M9-L2](30-M09-L02.md) · Last accessed: 2026-12-03
+- [Halford, K. J.; Weight, W. D.; Schreiber, R. P. (2006) – Interpretation of transmissivity estimates from single-well pumping aquifer tests](https://www.usgs.gov/publications/interpretation-transmissivity-estimates-single-well-pumping-aquifer-tests) · Subject relevance: [M9-L2](30-M09-L02.md) · Last accessed: 2026-12-03
+- [Harp, E. L.; Reid, M. E.; Michael, J. A. (2004) – Hazard Analysis of Landslides Triggered by Typhoon Chata’an, USGS OFR 2004-1348](https://pubs.usgs.gov/of/2004/1348/ofr20041348_pamphlet_Revision.pdf) · Subject relevance: [M9-L3](30-M09-L03.md) · Last accessed: 2026-12-03
+- [Lu, N.; Godt, J. W. (2008) – Infinite slope stability under steady unsaturated seepage conditions](https://www.usgs.gov/publications/infinite-slope-stability-under-steady-unsaturated-seepage-conditions) · Subject relevance: [M9-L3](30-M09-L03.md) · Last accessed: 2026-12-03
