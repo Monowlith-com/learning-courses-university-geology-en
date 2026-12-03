@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_en:study-path"
 series_id: "university_geology_en:_index"
-series_part: 30
-document_version: "1.0.2"
+series_part: 36
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Study path"
 author: "Stephan Kühn"
 document_type: "Study path"
@@ -37,5 +37,10 @@ Complete M1–M2 as foundations, then M3–M4 and M5–M6. M7 assumes these conc
 - [Quantitative field and subsurface methods](30-M09-L01.md)
 
 After M8, quantitative extensions follow that are optional for the bachelor foundation pathway. M9-L2 is core material in the advanced pathway offered here; M9-L3 is elective material. M9-L1 serves as a bridge: revise trigonometry and angle conventions. M9-L2 is a foundational model at an advanced level; review logarithms, units and Darcy flow. M9-L3 extends engineering geology; review force decomposition and effective stress. Finally, prepare a table for each calculation with inputs, assumptions, result, sensitivity and additional observations needed. Supervised field and laboratory work and numerical modelling remain necessary for university study.
+
+After M9, two optional elective modules extend the quantitative field and subsurface methods: applied geophysics and remote sensing, and hydrogeological and geochemical models. Start with the first lesson of each module; document modelling assumptions and the limitations of synthetic examples.
+
+- [M10 – Applied geophysics and remote sensing](30-M10-L01.md)
+- [M11 – Hydrogeological and geochemical models](30-M11-L01.md)
 
 [Sources](60-Sources.md)

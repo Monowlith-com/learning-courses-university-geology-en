@@ -1,10 +1,10 @@
 ---
 document_id: "university_geology_en:sources"
 series_id: "university_geology_en:_index"
-series_part: 31
-document_version: "1.0.2"
+series_part: 37
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Sources"
 author: "Stephan Kühn"
 document_type: "Sources"
@@ -69,3 +69,12 @@ license: "CC BY-NC-SA 4.0 International"
 - [Halford, K. J.; Weight, W. D.; Schreiber, R. P. (2006) – Interpretation of transmissivity estimates from single-well pumping aquifer tests](https://www.usgs.gov/publications/interpretation-transmissivity-estimates-single-well-pumping-aquifer-tests) · Subject relevance: [M9-L2](30-M09-L02.md) · Last accessed: 2026-12-03
 - [Harp, E. L.; Reid, M. E.; Michael, J. A. (2004) – Hazard Analysis of Landslides Triggered by Typhoon Chata’an, USGS OFR 2004-1348](https://pubs.usgs.gov/of/2004/1348/ofr20041348_pamphlet_Revision.pdf) · Subject relevance: [M9-L3](30-M09-L03.md) · Last accessed: 2026-12-03
 - [Lu, N.; Godt, J. W. (2008) – Infinite slope stability under steady unsaturated seepage conditions](https://www.usgs.gov/publications/infinite-slope-stability-under-steady-unsaturated-seepage-conditions) · Subject relevance: [M9-L3](30-M09-L03.md) · Last accessed: 2026-12-03
+
+## Additional advanced module sources {#advanced-sources}
+
+- [US EPA – Electrical Resistivity](https://www.epa.gov/environmental-geophysics/electrical-resistivity) · [M10-L1](30-M10-L01.md) · Basic Concept; four electrodes and apparent resistivity · Last accessed: 2026-12-03
+- [US EPA – Ground Penetrating Radar (GPR)](https://www.epa.gov/environmental-geophysics/ground-penetrating-radar-gpr) · [M10-L2](30-M10-L02.md) · Basic Concept; reflection, travel time and electrical properties · Last accessed: 2026-12-03
+- [NASA Earth Observatory – Remote Sensing](https://science.nasa.gov/earth/earth-observatory/remote-sensing/) · [M10-L3](30-M10-L03.md) · Spectral Signatures and Remote Sensing Methods; spectral bands and display · Last accessed: 2026-12-03
+- [USGS – ModelMuse Help: Boundary Conditions](https://water.usgs.gov/nrp/gwsoftware/ModelMuse/Help/boundary_conditions5.html) · [M11-L1](30-M11-L01.md) · Three boundary types, inflow and extraction · Last accessed: 2026-12-03
+- [USGS – PHREEQC Version 3: Introduction](https://water.usgs.gov/water-resources/software/PHREEQC/documentation/phreeqc3-html/phreeqc3-2.htm) · [M11-L2](30-M11-L02.md) · Capabilities of PHREEQC Version 3; activities and saturation indices · Last accessed: 2026-12-03
+- [USGS – PHREEQC Version 3: Description and Examples](https://pubs.usgs.gov/tm/06/a43/) · [M11-L3](30-M11-L03.md) · Abstract; transport, equilibrium and kinetic reactions · Last accessed: 2026-12-03

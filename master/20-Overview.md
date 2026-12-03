@@ -2,9 +2,9 @@
 document_id: "university_geology_en:_index"
 series_id: "university_geology_en:_index"
 series_part: 2
-document_version: "1.0.2"
+document_version: "1.0.3"
 created: "2026-11-27"
-updated: "2026-12-03"
+updated: "2026-12-04"
 title: "Course overview – University · Geology"
 author: "Stephan Kühn"
 document_type: "Course overview"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 This compact self-study course covers geological materials, processes, time, structures and data. It draws on Earth science bachelor curricula and includes selected quantitative extensions at master level. It does not replace laboratory or field training and grants no ECTS credits. Prerequisites: school mathematics, basic physics and chemistry; ideally introductory statistics. All calculations and mapping cases are synthetic learning models.
 
-The course comprises 9 modules and 27 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study as well as learners seeking advanced topics. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
+The course comprises 11 modules and 33 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study as well as learners seeking advanced topics. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
 
 **Introduction:** [Geology](10-Introduction.md).
 
@@ -118,6 +118,26 @@ Advanced study after M1–M8: Apparent dip and cross-section geometry, Pumping t
 - [M9-L2 – Pumping tests and aquifer parameters](30-M09-L02.md)
 
 - [M9-L3 – Effective stress and slope stability](30-M09-L03.md)
+
+## M10 – Applied geophysics and remote sensing {#S11}
+
+Elective specialisation: Electrical surveying and apparent resistivity, Ground-penetrating radar and travel-time interpretation, Spectral remote sensing and ground validation.
+
+- [M10-L1 – Electrical surveying and apparent resistivity](30-M10-L01.md)
+
+- [M10-L2 – Ground-penetrating radar and travel-time interpretation](30-M10-L02.md)
+
+- [M10-L3 – Spectral remote sensing and ground validation](30-M10-L03.md)
+
+## M11 – Hydrogeological and geochemical models {#S12}
+
+Elective specialisation: Groundwater models and boundary conditions, Water chemistry and mineral saturation, Reactive solute transport and model testing.
+
+- [M11-L1 – Groundwater models and boundary conditions](30-M11-L01.md)
+
+- [M11-L2 – Water chemistry and mineral saturation](30-M11-L02.md)
+
+- [M11-L3 – Reactive solute transport and model testing](30-M11-L03.md)
 
 ## Companion material {#S9}
 
