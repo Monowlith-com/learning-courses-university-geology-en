@@ -2,7 +2,7 @@
 document_id: "university_geology_en:_index"
 series_id: "university_geology_en:_index"
 series_part: 2
-document_version: "1.0.3"
+document_version: "1.0.4"
 created: "2026-11-27"
 updated: "2026-12-04"
 title: "Course overview – University · Geology"
@@ -25,7 +25,7 @@ license: "CC BY-NC-SA 4.0 International"
 
 This compact self-study course covers geological materials, processes, time, structures and data. It draws on Earth science bachelor curricula and includes selected quantitative extensions at master level. It does not replace laboratory or field training and grants no ECTS credits. Prerequisites: school mathematics, basic physics and chemistry; ideally introductory statistics. All calculations and mapping cases are synthetic learning models.
 
-The course comprises 11 modules and 33 lessons, each with an example, two self-check exercises and a teaching graphic. It is intended for prospective students and independent learners beginning Earth science study as well as learners seeking advanced topics. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
+The course comprises 15 modules and 45 lessons with examples and self-check exercises; the 33 existing lessons include teaching graphics. It is intended for prospective students and independent learners beginning Earth science study as well as learners seeking advanced topics. Learning goal: explain rocks and Earth processes, perform model calculations and combine geological observations into a testable reconstruction.
 
 **Introduction:** [Geology](10-Introduction.md).
 
@@ -138,6 +138,38 @@ Elective specialisation: Groundwater models and boundary conditions, Water chemi
 - [M11-L2 – Water chemistry and mineral saturation](30-M11-L02.md)
 
 - [M11-L3 – Reactive solute transport and model testing](30-M11-L03.md)
+
+## M12 – Field methods {#S13}
+
+**Level:** Bachelor · Elective
+
+- [M12-L1 – Outcrop description](30-M12-L01.md)
+- [M12-L2 – Structural measurements](30-M12-L02.md)
+- [M12-L3 – Field notebook and sampling plan](30-M12-L03.md)
+
+## M13 – Regional geology {#S14}
+
+**Level:** Bachelor · Elective
+
+- [M13-L1 – Regional geological units](30-M13-L01.md)
+- [M13-L2 – Geological map correlation](30-M13-L02.md)
+- [M13-L3 – Basin and mountain belt evolution](30-M13-L03.md)
+
+## M14 – Quantitative geoscience {#S15}
+
+**Level:** Bachelor–Master · Bridge
+
+- [M14-L1 – Uncertainty propagation](30-M14-L01.md)
+- [M14-L2 – Inverse models](30-M14-L02.md)
+- [M14-L3 – Numerical discretisation](30-M14-L03.md)
+
+## M15 – Geothermal energy {#S16}
+
+**Level:** Master · Elective
+
+- [M15-L1 – Heat transport](30-M15-L01.md)
+- [M15-L2 – Reservoir characterization](30-M15-L02.md)
+- [M15-L3 – Sustainable heat extraction](30-M15-L03.md)
 
 ## Companion material {#S9}
 

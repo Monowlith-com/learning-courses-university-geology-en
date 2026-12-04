@@ -1,8 +1,8 @@
 ---
 document_id: "university_geology_en:study-path"
 series_id: "university_geology_en:_index"
-series_part: 36
-document_version: "1.0.3"
+series_part: 48
+document_version: "1.0.4"
 created: "2026-11-27"
 updated: "2026-12-04"
 title: "Study path"
@@ -44,3 +44,12 @@ After M9, two optional elective modules extend the quantitative field and subsur
 - [M11 – Hydrogeological and geochemical models](30-M11-L01.md)
 
 [Sources](60-Sources.md)
+
+## Additional elective and bridge profiles {#S1}
+
+Take M12 after M8/M9, M13 after M5/M6 and M12; M14 after M9, M15 after M7/M11/M14. Field and laboratory practice still require supervision.
+
+- [M12 – Field methods](30-M12-L01.md) · Bachelor · Elective
+- [M13 – Regional geology](30-M13-L01.md) · Bachelor · Elective
+- [M14 – Quantitative geoscience](30-M14-L01.md) · Bachelor–Master · Bridge
+- [M15 – Geothermal energy](30-M15-L01.md) · Master · Elective
